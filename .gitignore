@@ -2,3 +2,21 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Scraped data
+papers/
+scrapped_txt/
+20-f/
+tables/*.csv
+tables/*.jsonl
+tables/revisit_urls.txt
+tables/unsuccessful_urls.csv
+url.txt
+urls.txt
+selected.csv
+
+# Auth/state
+.auth_storage.json
+
+# Misc
+requirements 2.txt
