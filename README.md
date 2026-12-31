@@ -6,13 +6,6 @@ Important: Respect copyright and IU usage policies. Use this for personal, licen
 
 ## Quick Start
 
-```zsh
-cd /Users/clorissmw/Desktop/dataextraction
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python -m playwright install
-
 # First-time: login to IU proxy and save session
 python proxy_scraper.py --login --storage .auth_storage.json --no-headless
 
@@ -20,15 +13,6 @@ python proxy_scraper.py --login --storage .auth_storage.json --no-headless
 python proxy_scraper.py --urls-file urls.txt --download --headless --storage .auth_storage.json
 ```
 
-## Setup
-
-```zsh
-cd /Users/clorissmw/Desktop/dataextraction
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python -m playwright install
-```
 
 ## First-time Login
 
